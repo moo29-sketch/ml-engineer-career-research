@@ -31,3 +31,16 @@ Current work: https://moo29-sketch.github.io/ml-engineer-career-research/ | Repo
 Changed: Added 3 employer descriptions, qualifications, skills gaps and a two-career comparison.
 Checked: Compared supplied descriptions; independent live checks and peer retest not run.
 Next: Confirm source dates/details, cross-link second site, and complete issue feedback/retest.
+
+
+## Portfolio case study draft: When a model gets it wrong
+
+**Question.** How can a reviewer catch a plausible but incorrect decision in AI-assisted code?
+
+**Example.** The Rock–Paper–Scissors rule takes the player move first. For `determine_winner("rock", "paper")`, the expected result is `"lose"` because paper beats rock. A hypothetical model suggestion of `"win"` would reverse the player’s perspective.
+
+**Pass/fail check.** Pass only if the function returns `"lose"` for that input. The parameterized test checks the other eight matchups too. A Flask integration test sends Rock with the computer fixed to Paper and checks both visible moves and the loss message.
+
+**Evidence.** [Game logic](https://github.com/moo29-sketch/my-rps/blob/main/game.py) · [Test revision and diff](https://github.com/moo29-sketch/my-rps/pull/3/files) · [Automated results](https://github.com/moo29-sketch/my-rps/pull/3/checks).
+
+**Peer review task.** Find the expected Rock-versus-Paper result and the assertion that would catch a reversed outcome. Record any confusion and retry after a documented change. Peer review is pending.
