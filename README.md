@@ -41,7 +41,7 @@ Next: Confirm source dates/details, cross-link second site, and complete issue f
 
 **Pass/fail check.** Pass only if the function returns `"lose"` for that input. The parameterized test checks the other eight matchups too. A Flask integration test sends Rock with the computer fixed to Paper and checks both visible moves and the loss message.
 
-**Evidence.** [Game logic](https://github.com/moo29-sketch/my-rps/blob/main/game.py) · [Test revision and diff](https://github.com/moo29-sketch/my-rps/pull/3/files) · [Automated results](https://github.com/moo29-sketch/my-rps/pull/3/checks).
+**Evidence.** The implementation and tests live in the separate [my-rps repository](https://github.com/moo29-sketch/my-rps). Open the [Rock versus Paper input and expected result (line 14)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L14), then the [assertion (line 26)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L26). The [passing automated checks](https://github.com/moo29-sketch/my-rps/pull/3/checks) give the full test result.
 
 **Peer review task.** Find the expected Rock-versus-Paper result and the assertion that would catch a reversed outcome. Record any confusion and retry after a documented change. Peer review is pending.
 
