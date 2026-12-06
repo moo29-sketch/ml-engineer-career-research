@@ -51,3 +51,12 @@ Next: Confirm source dates/details, cross-link second site, and complete issue f
 - December 5, 2026 — The published career research page loaded. Pressing Enter on the Skip to main content link navigated to `#main`. This was a targeted keyboard check.
 - The Accenture source opened to the employer’s Palantir Forward Deployed Engineer description. The Lockheed Martin and Blackstone URLs were tried, but their posting details could not be verified from the returned pages.
 - A classmate review, phone layout check, and reviewer retry remain pending.
+
+
+### Improve and Hand Off
+
+[Peer review issue #2](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2) found the expected loss and assertion, but the full diff made both harder to locate. The case study is here in the portfolio. The implementation and tests live in the separate [my-rps repository](https://github.com/moo29-sketch/my-rps).
+
+**Retry task:** Find the [Rock vs Paper case yielding `lose` (line 14)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L14), then open the [assertion that compares the actual and expected results (line 26)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L26). The [Flask integration test](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L29-L40) and [passing CI run](https://github.com/moo29-sketch/my-rps/actions/runs/47561874477) provide supporting evidence.
+
+**Review status:** Direct links added. Reviewer retry pending in issue #2.
