@@ -43,14 +43,14 @@ Next: Confirm source dates/details, cross-link second site, and complete issue f
 
 **Evidence.** The implementation and tests live in the separate [my-rps repository](https://github.com/moo29-sketch/my-rps). Open the [Rock versus Paper input and expected result (line 14)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L14), then the [assertion (line 26)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L26). The [passing automated checks](https://github.com/moo29-sketch/my-rps/pull/3/checks) give the full test result.
 
-**Peer review task.** Find the expected Rock-versus-Paper result and the assertion that would catch a reversed outcome. Record any confusion and retry after a documented change. Peer review is pending.
+**Peer review task.** Find the expected Rock-versus-Paper result and the assertion that would catch a reversed outcome. Record any confusion and retry after a documented change. See the Improve and Hand Off section for the completed peer retry.
 
 
 ## Portfolio checks before peer review
 
 - December 5, 2026 — The published career research page loaded. Pressing Enter on the Skip to main content link navigated to `#main`. This was a targeted keyboard check.
 - The Accenture source opened to the employer’s Palantir Forward Deployed Engineer description. The Lockheed Martin and Blackstone URLs were tried, but their posting details could not be verified from the returned pages.
-- A classmate review, phone layout check, and reviewer retry remain pending.
+- A phone layout check remains pending. The classmate review and retry are recorded below.
 
 
 ### Improve and Hand Off
@@ -59,4 +59,4 @@ Next: Confirm source dates/details, cross-link second site, and complete issue f
 
 **Retry task:** Find the [Rock vs Paper case yielding `lose` (line 14)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L14), then open the [assertion that compares the actual and expected results (line 26)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L26). The [Flask integration test](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L29-L40) and [passing CI run](https://github.com/moo29-sketch/my-rps/actions/runs/47561874477) provide supporting evidence.
 
-**Review status:** Direct links added. Reviewer retry pending in issue #2.
+**Review status:** Direct links added. On December 6, Tom retried the task manually and confirmed that line 14 opened the expected loss case and line 26 opened the assertion. [Peer retry evidence](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2).
