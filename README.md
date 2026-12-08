@@ -60,3 +60,15 @@ Next: Confirm source dates/details, cross-link second site, and complete issue f
 **Retry task:** Find the [Rock vs Paper case yielding `lose` (line 14)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L14), then open the [assertion that compares the actual and expected results (line 26)](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L26). The [Flask integration test](https://github.com/moo29-sketch/my-rps/blob/3626228296a83586d8282aa579a03d75ca3d6e10/tests/test_game.py#L29-L40) and [passing CI run](https://github.com/moo29-sketch/my-rps/actions/runs/47561874477) provide supporting evidence.
 
 **Review status:** Direct links added. On December 6, Tom retried the task manually and confirmed that line 14 opened the expected loss case and line 26 opened the assertion. [Peer retry evidence](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2).
+
+
+## First Working Slice
+
+The [published career research site](https://moo29-sketch.github.io/ml-engineer-career-research/) is the first working portfolio slice. It presents the machine-learning engineering research and its sources. The [Rock versus Paper case study](#portfolio-case-study-draft-when-a-model-gets-it-wrong) adds a concrete example of checking an AI-assisted implementation against an expected result. [Peer issue #2](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2) records the review and retry. The [portfolio source](https://github.com/moo29-sketch/ml-engineer-career-research) and [GitHub profile](https://github.com/moo29-sketch) are available. Résumé and LinkedIn links and a separate Creative Project case study are still pending in this record.
+
+## Integrated Build
+
+- [Career research site](https://moo29-sketch.github.io/ml-engineer-career-research/) and [source repository](https://github.com/moo29-sketch/ml-engineer-career-research).
+- [RPS testing case study](#portfolio-case-study-draft-when-a-model-gets-it-wrong), with direct links to the test case and assertion verified by a classmate on retry.
+- [Bench & Bolt group project](https://garetjax6905.github.io/bench-and-bolt-studio/#review-3): Mo’s contribution was the coordinator’s Accept, Decline, and Complete actions, server-side rules for legal status changes, and persistent status history. [Merged queue PR](https://github.com/GaretJax6905/bench-and-bolt-studio/pull/2) includes Tom’s review and the passing checks.
+- **Verification:** The keyboard skip link worked on the career site. Tom confirmed the direct test links worked. The phone check, résumé and LinkedIn links, and separate Creative Project case study remain pending in this record.
