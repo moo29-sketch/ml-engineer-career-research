@@ -32,3 +32,5 @@ Tom found the Rock versus Paper result and its assertion hard to locate in the f
 - [Portfolio source and earlier case study](https://github.com/moo29-sketch/ml-engineer-career-research)
 - [Portfolio feedback and retry](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2)
 - [RPS source and tests](https://github.com/moo29-sketch/my-rps)
+
+- [LinkedIn profile](https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi)
