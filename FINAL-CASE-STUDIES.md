@@ -34,3 +34,5 @@ Tom found the Rock versus Paper result and its assertion hard to locate in the f
 - [RPS source and tests](https://github.com/moo29-sketch/my-rps)
 
 - [LinkedIn profile](https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi)
+
+- [Résumé](RESUME.md)
