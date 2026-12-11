@@ -1,0 +1,34 @@
+# IS218 Final Portfolio Case Studies
+
+## Barrel Breaker
+
+I designed a Western brick-breaker with Story, Arcade, and Timed modes. I chose capped, difficulty-specific acceleration to increase the challenge while keeping paddle controls simple. The Flask edition associates stage results with authenticated accounts in SQLite. A uniqueness rule prevents duplicate stage results, and queries use the signed-in account to retrieve private history.
+
+Tom reported a blank page during the initial playtest. Restoring the complete game template fixed it, and he confirmed the game loaded. On a later retry, he verified that switching accounts hid the first account’s Story slots and that signing back in restored them. AI assisted with implementation and tests. I used automated checks for repeat saves, account isolation, session expiry, and persistence.
+
+- [Run the app locally](https://github.com/moo29-sketch/barrel-breaker-frontier-trail#run-locally)
+- [Source code and project record](https://github.com/moo29-sketch/barrel-breaker-frontier-trail)
+- [Peer feedback, changes, and retry](https://github.com/moo29-sketch/barrel-breaker-frontier-trail/issues/1)
+- [Automated checks](https://github.com/moo29-sketch/barrel-breaker-frontier-trail/actions)
+
+## Bench and Bolt
+
+Our team built a repair inquiry manager for a bike shop that needed one place to track requests. I implemented the coordinator queue’s accept, decline, and complete actions, enforced allowed transitions, and added status history. Tom reviewed and merged my changes. Validating transitions keeps a request from moving directly from Pending review to Completed.
+
+A classmate found the switch from shop staff to coordinator confusing. The team clarified who each page was for, renamed the rider field, and linked directly to the queue after saving. The classmate confirmed on retry that the roles and field made sense. The final team record reports 40 tests and documents the workflow and accessibility checks.
+
+- [Run the app locally](https://github.com/GaretJax6905/bench-and-bolt-studio#readme)
+- [My queue contribution](https://github.com/GaretJax6905/bench-and-bolt-studio/pull/2)
+- [Classmate issue and retry](https://github.com/GaretJax6905/bench-and-bolt-studio/issues/3)
+- [Team handoff](https://garetjax6905.github.io/bench-and-bolt-studio/#review-4)
+
+## Portfolio
+
+I organized my work around short case studies that connect a project decision to visible evidence. My career research explores ML engineering, and the Rock versus Paper case walks through a concrete example of verifying a program rule with an automated test. The portfolio separates the explanation from the code so a reader can follow the decision first and inspect the implementation when needed.
+
+Tom found the Rock versus Paper result and its assertion hard to locate in the full diff. I added direct links to the relevant lines. He verified on retry that both links took him to the intended lines. The earlier project record also documents a keyboard skip-link check. Résumé and LinkedIn links are still pending in that record.
+
+- [Career research site](https://moo29-sketch.github.io/ml-engineer-career-research/)
+- [Portfolio source and earlier case study](https://github.com/moo29-sketch/ml-engineer-career-research)
+- [Portfolio feedback and retry](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2)
+- [RPS source and tests](https://github.com/moo29-sketch/my-rps)
