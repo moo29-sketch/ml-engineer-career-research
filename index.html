@@ -5,30 +5,59 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="#060c17" name="theme-color"/>
-<meta content="An evidence-led career research mission exploring machine learning engineering, forward-deployed engineering, and applied AI roles." name="description"/>
-<title>ML ENGINEER // Career Mission Control</title>
+<meta name="description" content="Portfolio of Mosopefoluwa Opeyemi-Ajayi, featuring Barrel Breaker, Bench &amp; Bolt, and ML engineering research."/>
+<title>Mosopefoluwa Opeyemi-Ajayi | ORBIT Portfolio</title>
 <link href="styles.css" rel="stylesheet"/>
 <script defer="" src="script.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const revealResearch = () => {
+    if (!['#mission', '#evidence', '#compare', '#blueprint', '#review'].includes(location.hash)) return;
+    const research = document.querySelector('.portfolio-research');
+    if (research.open) return;
+    research.open = true;
+    document.getElementById(location.hash.slice(1)).scrollIntoView();
+  };
+  revealResearch();
+  window.addEventListener('hashchange', revealResearch);
+});
+</script>
+<style>
+.portfolio-hero h1 {font-size:clamp(2.2rem,5.45vw,5rem);line-height:1.05;overflow-wrap:anywhere}
+.portfolio-hero .hero-lead {max-width:36rem}
+.portfolio-feature {display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:1.75rem;align-items:center;padding:clamp(1.25rem,4vw,3rem);border-top:2px solid #6ecaff}
+.portfolio-feature h3 {font-size:clamp(1.9rem,4vw,3.35rem);line-height:1.1;margin:.45em 0}
+.portfolio-feature .hero-actions {margin-top:1.25rem;flex-wrap:wrap}
+.portfolio-facts {display:grid;gap:1rem;margin:0;padding:1.25rem;background:#081627;border:1px solid #244266}
+.portfolio-facts div {display:grid;gap:.25rem}
+.portfolio-facts dt {color:#9ad5ff;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+.portfolio-facts dd {margin:0;color:#e3edf8}
+.portfolio-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.portfolio-grid .panel {padding:1.4rem}
+.portfolio-grid a,.portfolio-research summary {color:#9ad5ff}
+.portfolio-research summary {cursor:pointer;font-weight:700;padding:1rem 0}
+#projects,#profile,#research {scroll-margin-top:6rem}
+@media(max-width:720px){.portfolio-feature,.portfolio-grid{grid-template-columns:1fr}.portfolio-hero .orbital-visual{display:none}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 <div aria-hidden="true" class="starfield"></div>
 <header class="site-header">
-<a aria-label="Career Mission Control home" class="logo" href="#top"><span class="logo-mark">✦</span> ORBIT<span class="logo-faint">/</span>ML <span class="logo-small">MISSION CONTROL</span></a>
+<a aria-label="Portfolio home" class="logo" href="#top"><span class="logo-mark">✦</span> ORBIT<span class="logo-faint">/</span>ML <span class="logo-small">PORTFOLIO</span></a>
 <button aria-controls="site-nav" aria-expanded="false" class="nav-toggle">MENU <span aria-hidden="true">☰</span></button>
 <nav aria-label="Primary navigation" class="site-nav" id="site-nav">
-<a href="#mission">Mission</a><a href="#evidence">Evidence</a><a href="#compare">Compare</a><a href="#blueprint">Blueprint</a><a href="#review">Review</a>
+<a href="#projects">Projects</a><a href="#profile">Profile</a><a href="#research">Research</a>
 </nav>
-<span class="header-status"><i></i> RESEARCH IN PROGRESS</span>
+<span class="header-status"><i></i> PORTFOLIO</span>
 </header>
 <main id="main">
-<section class="hero wrap" id="top">
+<section class="hero wrap portfolio-hero" id="top">
 <div class="hero-copy">
-<div class="eyebrow"><span class="eyebrow-line"></span> CAREER EXPLORATION / IS218 REVIEW 01</div>
-<h1>ENGINEERING<br/><span>INTELLIGENCE.</span></h1>
-<p class="hero-lead">A career research mission exploring how machine learning engineers turn data, code, and models into systems that work beyond the lab.</p>
-<div class="hero-actions"><a class="btn primary" href="#mission">EXPLORE THE MISSION <span>↗</span></a><a class="btn secondary" href="#evidence">VIEW SOURCE LOG ↗</a></div>
-<p class="hero-foot">MISSION ID: IS218-R1 · RESEARCH CAPTURE: NOV 18, 2026 · STATUS: EVIDENCE COLLECTED</p>
+<div class="eyebrow"><span class="eyebrow-line"></span> BUSINESS INFORMATION SYSTEMS · NJIT</div>
+<h1>Mosopefoluwa<br/><span>Opeyemi-Ajayi</span></h1>
+<p class="hero-lead">I’m an NJIT student with web maintenance experience at NYC DOT and an interest in software development and machine learning.</p>
+<div class="hero-actions"><a class="btn primary" href="#projects">Featured project ↓</a><a class="btn secondary" href="https://github.com/moo29-sketch/ml-engineer-career-research/blob/main/RESUME.md">Résumé ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi">LinkedIn ↗</a></div>
 </div>
 <div aria-hidden="true" class="orbital-visual">
 <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
@@ -38,7 +67,25 @@
 <div class="visual-footer">FIG 01. // FROM DATA TO DEPLOYMENT</div>
 </div>
 </section>
-<div class="telemetry-bar"><div class="wrap telemetry-inner"><span>◉ RESEARCH SIGNAL <b>ACTIVE</b></span><span>FOCUS <b>MACHINE LEARNING ENGINEER</b></span><span>CHECKPOINTS <b>06</b></span><span class="telemetry-last">MISSION CLOCK <b id="clock">--:--:-- UTC</b></span></div></div>
+<section class="section wrap" id="projects" aria-labelledby="projects-title">
+<div class="section-heading"><h2 id="projects-title">Selected projects<span class="blue-dot">.</span></h2></div>
+<article class="panel portfolio-feature" aria-labelledby="barrel-title">
+<div><p class="section-kicker">FEATURED VIDEO GAME</p><h3 id="barrel-title">Barrel Breaker: Frontier Trail</h3><p>A pixel-art Western brick breaker with 20 stages and three ways to play. The Flask edition saves private run history for each signed-in player.</p><div class="hero-actions"><a class="btn primary" href="https://github.com/moo29-sketch/barrel-breaker-frontier-trail#run-locally">Run it locally ↗</a><a class="btn secondary" href="https://github.com/moo29-sketch/ml-engineer-career-research/blob/main/FINAL-CASE-STUDIES.md#barrel-breaker">Read the case study ↗</a></div></div>
+<dl class="portfolio-facts"><div><dt>Modes</dt><dd>Story · Arcade · Timed</dd></div><div><dt>Built with</dt><dd>JavaScript · Flask · SQLite</dd></div><div><dt>Peer-tested</dt><dd><a href="https://github.com/moo29-sketch/barrel-breaker-frontier-trail/issues/1">Story save isolation ↗</a></dd></div></dl>
+</article>
+<div class="portfolio-grid">
+<article class="panel"><h3>Bench &amp; Bolt</h3><p>I built the repair queue’s status actions, transition rules, and history for a team project.</p><a href="https://github.com/GaretJax6905/bench-and-bolt-studio/pull/2">See my contribution ↗</a></article>
+<article class="panel"><h3>Rock Paper Scissors</h3><p>See how an automated test checks that choosing Rock against Paper returns a loss.</p><a href="https://github.com/moo29-sketch/ml-engineer-career-research/blob/main/FINAL-CASE-STUDIES.md#portfolio">Read the testing case study ↗</a></article>
+</div>
+</section>
+<section class="section wrap" id="profile" aria-labelledby="profile-title">
+<div class="section-heading"><h2 id="profile-title">Profile<span class="blue-dot">.</span></h2><p>NJIT · Business Information Systems · NYC DOT web maintenance</p></div>
+<div class="hero-actions"><a class="btn primary" href="https://github.com/moo29-sketch/ml-engineer-career-research/blob/main/RESUME.md">View résumé ↗</a><a class="btn secondary" href="https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/moo29-sketch">GitHub ↗</a></div>
+</section>
+<section id="research" aria-labelledby="research-title">
+<div class="wrap section-heading"><h2 id="research-title">Career research<span class="blue-dot">.</span></h2><p>How machine learning engineering compares with forward-deployed engineering and applied AI roles.</p></div>
+<details class="portfolio-research"><summary class="wrap">Open the original research and source notes</summary>
+<div class="telemetry-bar"><div class="wrap telemetry-inner"><span>RESEARCH FOCUS <b>MACHINE LEARNING ENGINEERING</b></span><span class="telemetry-last">MISSION CLOCK <b id="clock">--:--:-- UTC</b></span></div></div>
 <section class="section wrap" id="mission">
 <div class="section-heading"><p class="section-kicker">01 / MISSION PARAMETERS</p><h2>THE QUESTION<span class="blue-dot">.</span></h2><p>One focused question, a provisional answer, and a clear next action.</p></div>
 <div class="mission-grid">
@@ -85,7 +132,9 @@
 <div class="review-stack"><article class="panel"><div class="panel-label">GITHUB REVIEW PROTOCOL</div><h3>Feedback → Fix → Retry</h3><p>Present this research site to a partner. Ask them to open a GitHub issue identifying a specific problem, the page or section, and a reproducible check. Reply with your decision; link the edited documentation and commit. Ask the reviewer to retry the steps before closing the resolved issue.</p></article><article class="panel"><div class="panel-label">CROSS-LINK / SECOND RESEARCH SITE</div><h3>AI / Programming Exploration</h3><p>A separate individual project belongs to Creative Project Plan. Replace the placeholder below once its URL exists.</p><a class="inactive-link" href="#review" title="Placeholder: update with the published second research URL">SECOND SITE LINK — NOT SET ↗</a></article></div></div>
 <div class="next-strip"><div><span>NEXT CHECKPOINT</span><h3>Verify live employer pages. Get peer feedback. Cross-link the second site.</h3></div><a class="btn primary" href="#evidence">RETURN TO EVIDENCE ↗</a></div>
 </section>
+</details>
+</section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><strong>✦ ORBIT/ML</strong><p>Career research site · IS218 Review 1 · Draft, not a final portfolio</p></div><div class="footer-links"><a href="https://kaw393939.github.io/is218-studio/projects/portfolio.html" rel="noopener noreferrer" target="_blank">PROJECT INSTRUCTIONS ↗</a><a href="https://kaw393939.github.io/is218-studio/examples/portfolio.html" rel="noopener noreferrer" target="_blank">PROJECT EXAMPLES ↗</a><a href="#top">BACK TO TOP ↑</a></div></div></footer>
+<footer class="footer"><div class="wrap footer-inner"><div><strong>✦ ORBIT/ML</strong><p>Mosopefoluwa Opeyemi-Ajayi</p></div><div class="footer-links"><a href="https://github.com/moo29-sketch/ml-engineer-career-research">SITE SOURCE ↗</a><a href="#top">BACK TO TOP ↑</a></div></div></footer>
 </body>
 </html>
