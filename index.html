@@ -121,10 +121,11 @@ main {
 <section class="section wrap" id="projects" aria-labelledby="projects-title">
 <div class="section-heading"><h2 id="projects-title">Selected projects<span class="blue-dot">.</span></h2></div>
 <article class="panel portfolio-feature" aria-labelledby="barrel-title">
-<div><p class="section-kicker">FEATURED VIDEO GAME</p><h3 id="barrel-title">Barrel Breaker: Frontier Trail</h3><p>A pixel-art Western brick breaker with 20 stages and three ways to play. The Flask edition saves private run history for each signed-in player.</p><div class="hero-actions"><a class="btn primary" href="#barrel-breaker-details">How the game works ↓</a></div></div>
+<div><p class="section-kicker">FEATURED VIDEO GAME</p><h3 id="barrel-title">Barrel Breaker: Frontier Trail</h3><p>A pixel-art Western brick breaker with 20 stages and three ways to play. The Flask edition saves private run history for each signed-in player.</p><div class="hero-actions"><a class="btn primary" href="Barrel-Breaker-Story-Saves.html" download>Download game (HTML) ↓</a><a class="btn secondary" href="#barrel-breaker-details">How the game works ↓</a></div></div>
 <dl class="portfolio-facts"><div><dt>Modes</dt><dd>Story · Arcade · Timed</dd></div><div><dt>Built with</dt><dd>JavaScript · Flask · SQLite</dd></div><div><dt>Peer-tested</dt><dd><a href="#barrel-breaker-playtest">Story save isolation ↓</a></dd></div></dl>
 <div class="project-detail" id="barrel-breaker-details">
   <h4>How the game works</h4>
+  <p>Open the downloaded HTML file in your browser to play offline.</p>
   <p><strong>Story</strong> unlocks stages in order. <strong>Arcade</strong> challenges you to finish with as few misses as possible. <strong>Timed</strong> measures how fast you clear a stage. Difficulty changes how quickly the ball accelerates, up to a speed cap.</p>
   <h4 id="barrel-breaker-playtest">What changed after playtesting</h4>
   <p>Tom found that two accounts on one browser could see the same Story saves. I separated the saves by account. On retry, he verified that account B could no longer see account A’s save and that the save returned when he signed back into A.</p>
