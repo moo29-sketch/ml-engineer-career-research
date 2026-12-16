@@ -2,7 +2,7 @@
 
 **Mosopefoluwa Opeyemi-Ajayi** · Business Information Systems at NJIT
 
-[Résumé](RESUME.md) · [LinkedIn](https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi) · [GitHub](https://github.com/moo29-sketch)
+[LinkedIn](https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi) · [GitHub](https://github.com/moo29-sketch)
 
 | Selected work | What to look for |
 | --- | --- |
@@ -45,4 +45,4 @@ A classmate found the switch from shop staff to coordinator confusing. The team 
 | **Researched ML engineering** and organized my work into short case studies that connect decisions to code and tests. | [Career research site](https://moo29-sketch.github.io/ml-engineer-career-research/) · [Earlier case study and keyboard check](https://github.com/moo29-sketch/ml-engineer-career-research) |
 | **Made the test easier to find.** Tom had trouble finding the result and assertion in the full diff. I added direct links to both lines, and he verified them on retry. | [Peer feedback and retry](https://github.com/moo29-sketch/ml-engineer-career-research/issues/2) · [Rock Paper Scissors source and tests](https://github.com/moo29-sketch/my-rps) |
 
-[**Résumé**](RESUME.md) · [**LinkedIn**](https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi) · [**GitHub**](https://github.com/moo29-sketch)
+[**LinkedIn**](https://www.linkedin.com/in/mosopefoluwa-opeyemi-ajayi) · [**GitHub**](https://github.com/moo29-sketch)
