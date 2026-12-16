@@ -83,6 +83,12 @@ main {
 @media (max-width:720px) { main { background-size:auto,auto,24px 24px,24px 24px; } #main .portfolio-feature { grid-template-columns:1fr; } }
 :focus-visible { outline:2px solid var(--hud-glow); outline-offset:3px; }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .starfield,.orbital-visual * { animation:none !important; } }
+
+.portfolio-feature > .project-detail { grid-column:1 / -1; border-top:1px solid var(--hud-edge); padding-top:1rem; }
+.project-detail h4 { margin:.35rem 0; color:#d6efff; }
+.project-detail p { margin:.35rem 0 .85rem; }
+.project-detail summary { color:#a1e2ff; cursor:pointer; margin:.5rem 0; }
+#barrel-breaker-details,#barrel-breaker-playtest { scroll-margin-top:6rem; }
 </style>
 </head>
 <body>
@@ -115,12 +121,21 @@ main {
 <section class="section wrap" id="projects" aria-labelledby="projects-title">
 <div class="section-heading"><h2 id="projects-title">Selected projects<span class="blue-dot">.</span></h2></div>
 <article class="panel portfolio-feature" aria-labelledby="barrel-title">
-<div><p class="section-kicker">FEATURED VIDEO GAME</p><h3 id="barrel-title">Barrel Breaker: Frontier Trail</h3><p>A pixel-art Western brick breaker with 20 stages and three ways to play. The Flask edition saves private run history for each signed-in player.</p><div class="hero-actions"><a class="btn primary" href="https://github.com/moo29-sketch/barrel-breaker-frontier-trail#run-locally">Run it locally ↗</a><a class="btn secondary" href="https://github.com/moo29-sketch/ml-engineer-career-research/blob/main/FINAL-CASE-STUDIES.md#barrel-breaker">Read the case study ↗</a></div></div>
-<dl class="portfolio-facts"><div><dt>Modes</dt><dd>Story · Arcade · Timed</dd></div><div><dt>Built with</dt><dd>JavaScript · Flask · SQLite</dd></div><div><dt>Peer-tested</dt><dd><a href="https://github.com/moo29-sketch/barrel-breaker-frontier-trail/issues/1">Story save isolation ↗</a></dd></div></dl>
+<div><p class="section-kicker">FEATURED VIDEO GAME</p><h3 id="barrel-title">Barrel Breaker: Frontier Trail</h3><p>A pixel-art Western brick breaker with 20 stages and three ways to play. The Flask edition saves private run history for each signed-in player.</p><div class="hero-actions"><a class="btn primary" href="#barrel-breaker-details">How the game works ↓</a></div></div>
+<dl class="portfolio-facts"><div><dt>Modes</dt><dd>Story · Arcade · Timed</dd></div><div><dt>Built with</dt><dd>JavaScript · Flask · SQLite</dd></div><div><dt>Peer-tested</dt><dd><a href="#barrel-breaker-playtest">Story save isolation ↓</a></dd></div></dl>
+<div class="project-detail" id="barrel-breaker-details">
+  <h4>How the game works</h4>
+  <p><strong>Story</strong> unlocks stages in order. <strong>Arcade</strong> challenges you to finish with as few misses as possible. <strong>Timed</strong> measures how fast you clear a stage. Difficulty changes how quickly the ball accelerates, up to a speed cap.</p>
+  <h4 id="barrel-breaker-playtest">What changed after playtesting</h4>
+  <p>Tom found that two accounts on one browser could see the same Story saves. I separated the saves by account. On retry, he verified that account B could no longer see account A’s save and that the save returned when he signed back into A.</p>
+  <details><summary>Local setup and test evidence</summary>
+    <p>The full game uses Flask for sign-in and private run history. <a href="https://github.com/moo29-sketch/barrel-breaker-frontier-trail#run-locally">Open the local setup instructions</a> or <a href="https://github.com/moo29-sketch/barrel-breaker-frontier-trail/issues/1">read the playtest and retry</a>.</p>
+  </details>
+</div>
 </article>
 <div class="portfolio-grid">
-<article class="panel"><h3>Bench &amp; Bolt</h3><p>I built the repair queue’s status actions, transition rules, and history for a team project.</p><a href="https://github.com/GaretJax6905/bench-and-bolt-studio/pull/2">See my contribution ↗</a></article>
-<article class="panel"><h3>Rock Paper Scissors</h3><p>See how an automated test checks that choosing Rock against Paper returns a loss.</p><a href="https://github.com/moo29-sketch/ml-engineer-career-research/blob/main/FINAL-CASE-STUDIES.md#portfolio">Read the testing case study ↗</a></article>
+<article class="panel"><h3>Bench &amp; Bolt</h3><p>I built the repair queue’s status actions, transition rules, and history for a team project.</p><details class="project-detail"><summary>What I built</summary><p>The coordinator can accept or decline a pending request and complete it after acceptance. The server rejects out-of-order changes and saves each valid change in the request’s history.</p></details><a href="https://garetjax6905.github.io/bench-and-bolt-studio/#review-4">Team project and handoff ↗</a></article>
+<article class="panel"><h3>Rock Paper Scissors</h3><p>See how an automated test checks that choosing Rock against Paper returns a loss.</p><details class="project-detail"><summary>How the test works</summary><p>The test passes <code>rock</code> as the player’s move and <code>paper</code> as the computer’s move. It asserts that the result is <code>lose</code>, which catches a rule that accidentally scores from the computer’s perspective.</p></details></article>
 </div>
 </section>
 <section class="section wrap" id="profile" aria-labelledby="profile-title">
@@ -181,6 +196,6 @@ main {
 </details>
 </section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><strong>✦ ORBIT/ML</strong><p>Mosopefoluwa Opeyemi-Ajayi</p></div><div class="footer-links"><a href="https://github.com/moo29-sketch/ml-engineer-career-research">SITE SOURCE ↗</a><a href="#top">BACK TO TOP ↑</a></div></div></footer>
+<footer class="footer"><div class="wrap footer-inner"><div><strong>✦ ORBIT/ML</strong><p>Mosopefoluwa Opeyemi-Ajayi</p></div><div class="footer-links"><a href="#research">CAREER RESEARCH ↑</a><a href="#top">BACK TO TOP ↑</a></div></div></footer>
 </body>
 </html>
