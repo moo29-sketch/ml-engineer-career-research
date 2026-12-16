@@ -38,6 +38,51 @@ document.addEventListener('DOMContentLoaded', () => {
 .portfolio-research summary {cursor:pointer;font-weight:700;padding:1rem 0}
 #projects,#profile,#research {scroll-margin-top:6rem}
 @media(max-width:720px){.portfolio-feature,.portfolio-grid{grid-template-columns:1fr}.portfolio-hero .orbital-visual{display:none}}
+
+/* Compact mission-control layout */
+:root { --hud-edge:#285073; --hud-glow:#73dfff; --hud-grid:rgba(108,178,255,.055); }
+body { background-color:#050a15; }
+main {
+  background-image:radial-gradient(ellipse at 90% 4%,#17346888,transparent 25rem),radial-gradient(ellipse at 3% 40%,#211a4f66,transparent 33rem),linear-gradient(90deg,var(--hud-grid) 1px,transparent 1px),linear-gradient(var(--hud-grid) 1px,transparent 1px);
+  background-size:auto,auto,32px 32px,32px 32px;
+}
+.site-header { background:#080f20f5; box-shadow:0 1px 0 #5599cd55,0 8px 28px #0006; }
+.hero.portfolio-hero { min-height:0; padding-block:clamp(1.8rem,4vw,3.5rem); gap:clamp(.75rem,2.5vw,2rem); }
+.portfolio-hero h1 { font-size:clamp(2rem,5.2vw,4.8rem); text-shadow:0 0 30px #48aafa35; }
+.portfolio-hero .orbital-visual { height:clamp(13rem,32vw,23rem); min-height:0; width:100%; }
+.portfolio-hero .planet { width:clamp(8rem,23vw,16rem); height:auto; aspect-ratio:1; }
+.portfolio-hero .orbit { max-width:100%; }
+.portfolio-hero .orbit-label { font-size:.6rem; }
+#main .section { padding-block:clamp(1.45rem,3.4vw,2.8rem); }
+#main .section-heading { margin-bottom:1rem; }
+#main .section-heading h2 { font-size:clamp(1.55rem,3.7vw,2.75rem); }
+#main .hero-actions { gap:.55rem; flex-wrap:wrap; margin:1rem 0 0; }
+#main .hero-actions .btn { min-height:2.65rem; padding:.58rem .85rem; }
+#main .panel, #main .source-card, #main .path-card, #main .story {
+  border-color:var(--hud-edge);
+  background:linear-gradient(135deg,#1a315d66,transparent 62%),#0b1529;
+  box-shadow:inset 0 1px 0 #91dcff20,0 8px 24px #02061155;
+}
+#main .panel, #main .path-card, #main .source-card { padding:clamp(.9rem,2.15vw,1.45rem); }
+#main .panel a, #main .source-card a, #main .path-card a, #main .employer-table a { text-underline-offset:.2em; }
+#main .portfolio-feature { border-top:2px solid var(--hud-glow); gap:1rem; }
+#main .portfolio-feature h3 { margin:.3em 0; }
+.portfolio-facts { gap:.75rem; border-left:2px solid #4fa9db; background:repeating-linear-gradient(0deg,transparent 0 7px,#87c5ff0c 7px 8px),#080f1e; }
+.portfolio-facts div + div { border-top:1px solid #254666; padding-top:.55rem; }
+.portfolio-grid .panel { border-left:2px solid #568ac7; }
+#profile { border-block:1px solid #2e567a; background:linear-gradient(90deg,#112544a8,#10192d66); }
+#research { padding-top:1.5rem; }
+.research-nav { display:flex; gap:.5rem; flex-wrap:wrap; margin:0 auto .8rem; }
+.research-nav a { color:#c5eaff; border:1px solid var(--hud-edge); background:#101d33; padding:.35rem .62rem; border-radius:.2rem; }
+.portfolio-research summary::marker { color:var(--hud-glow); }
+#main .section-alt { background:linear-gradient(90deg,#182447a3,#0a152a80); border-block:1px solid #305679; }
+#main .telemetry-bar, .footer { background:#090f20; border-top:1px solid #326083; }
+#main :is(.mission-grid,.source-grid,.research-grid,.compare-grid,.blueprint-grid,.story-grid,.review-grid) { gap:1rem; }
+@media (min-width:740px) { #main .research-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (min-width:700px) { #profile { display:flex; align-items:center; justify-content:space-between; gap:1rem; } #main #profile .section-heading,#main #profile .hero-actions { margin:0; } }
+@media (max-width:720px) { main { background-size:auto,auto,24px 24px,24px 24px; } #main .portfolio-feature { grid-template-columns:1fr; } }
+:focus-visible { outline:2px solid var(--hud-glow); outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .starfield,.orbital-visual * { animation:none !important; } }
 </style>
 </head>
 <body>
@@ -84,6 +129,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </section>
 <section id="research" aria-labelledby="research-title">
 <div class="wrap section-heading"><h2 id="research-title">Career research<span class="blue-dot">.</span></h2><p>How machine learning engineering compares with forward-deployed engineering and applied AI roles.</p></div>
+<nav class="wrap research-nav" aria-label="Research sections"><a href="#mission">Research question</a><a href="#evidence">Sources</a><a href="#compare">Career comparison</a><a href="#blueprint">Design</a><a href="#review">Review</a></nav>
 <details class="portfolio-research" open><summary class="wrap">Original research and source notes</summary>
 <div class="telemetry-bar"><div class="wrap telemetry-inner"><span>RESEARCH FOCUS <b>MACHINE LEARNING ENGINEERING</b></span><span class="telemetry-last">MISSION CLOCK <b id="clock">--:--:-- UTC</b></span></div></div>
 <section class="section wrap" id="mission">
